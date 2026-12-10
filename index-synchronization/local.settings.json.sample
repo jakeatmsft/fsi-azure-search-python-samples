@@ -1,0 +1,25 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "FUNCTIONS_WORKER_RUNTIME": "python",
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "SYNC_SCHEDULE": "0 */30 * * * *",
+    "SYNC_MODE": "sync",
+    "PRIMARY_SEARCH_ENDPOINT": "https://your-primary.search.windows.net",
+    "PRIMARY_INDEX_NAME": "your-primary-index",
+    "DR_SEARCH_ENDPOINT": "https://your-dr.search.windows.net",
+    "DR_INDEX_NAME": "your-dr-index",
+    "REPORT_STORAGE_ACCOUNT_URL": "https://yourstorage.blob.core.windows.net",
+    "REPORT_CONTAINER": "index-synchronization",
+    "VERSION_FIELD": "",
+    "DELETE_EXTRAS": "false",
+    "SOURCE_STABLE": "false",
+    "SINGLE_PAGE_SCAN": "false",
+    "SCAN_PAGE_SIZE": "200",
+    "WRITE_BATCH_SIZE": "100",
+    "COMPARE_PAGE_SIZE": "200",
+    "MAX_WRITE_ATTEMPTS": "5",
+    "VERIFY_ATTEMPTS": "6",
+    "VERIFY_DELAY_SECONDS": "10"
+  }
+}

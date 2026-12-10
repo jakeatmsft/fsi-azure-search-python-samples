@@ -1,0 +1,23 @@
+subscription_id = "00000000-0000-0000-0000-000000000000"
+location        = "westus2"
+name_prefix     = "index-sync"
+
+primary_search_service_id = "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/primary-rg/providers/Microsoft.Search/searchServices/your-primary"
+primary_index_name        = "your-primary-index"
+dr_search_service_id      = "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/dr-rg/providers/Microsoft.Search/searchServices/your-dr"
+dr_index_name             = "your-dr-index"
+
+service_plan_sku  = "B1"
+schedule_enabled = true
+
+sync = {
+  schedule      = "0 */30 * * * *"
+  mode          = "sync"
+  delete_extras = false
+  version_field = ""
+  source_stable = false
+}
+
+tags = {
+  environment = "sample"
+}
